@@ -28,3 +28,9 @@ Valid words for _replace_: rep, repl, replace, remove, change, substitute, destr
 ## Authorization
 Refactor can be disabled or authorized to everybody or just [admins](https://github.com/United-Programming/UPBot/wiki/AdminRoles).
 The _replace_ option is limited to Admins.
+
+## Examples
+
+![Unformatted Code](https://github.com/United-Programming/UPBot/blob/master/Images/Unformatted%20code.png)
+
+![Formatted Code](https://github.com/United-Programming/UPBot/blob/master/Images/Formatted%20code.png)
