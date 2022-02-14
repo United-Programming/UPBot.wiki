@@ -1,4 +1,4 @@
-#Games
+# Games
 The bot has a couple of very simple games that can be activated.
 
 One is **Bool** and one is **RPS** (_Rock, Paper, Scissors_)
