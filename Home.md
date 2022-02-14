@@ -20,7 +20,7 @@ Possible bot commands and configurations:
 * [Ranks](https://github.com/United-Programming/UPBot/wiki/Ranking) - Keeps track of some experience and contribution to the server in 4 different ways.
 * [Banned Words](https://github.com/United-Programming/UPBot/wiki/Banned-Words) - Remove posts containing specific words.
 * [Spam Protection](https://github.com/United-Programming/UPBot/wiki/Spam-Protection) - Feature to protect from fake malicious posts (free Discord Nitro!)
-* [Emoji for Roles](https://github.com/United-Programming/UPBot/wiki/Emoji-for-Roles) - Grants roles by adding emojis to specific messages
-* [Tracking TODO](link)
+* [Emoji for Roles](https://github.com/United-Programming/UPBot/wiki/Emoji-for-Roles) - Grants roles by adding emojis to specific messages.
+* [Tracking](https://github.com/United-Programming/UPBot/wiki/Tracking) - Keep track of who join and leave the server.
 * [Setup TODO](link)
-* [Logs](https://github.com/United-Programming/UPBot/wiki/Logs)
+* [Logs](https://github.com/United-Programming/UPBot/wiki/Logs) - Have a look of what happened with the bot.
