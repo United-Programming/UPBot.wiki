@@ -4,7 +4,7 @@ _Aliases_: **Clear**, **Purge**
 **MassDel** (**_Mass Delete_**) is used to remove a significant quantity of messages with a single command.
 
 ## Parameters
-**MassDel** _num_ 🡆 This will delete the last _num_ messages from the channel where it is executed.
+**MassDel** _num_ 🡆 This will delete the last _num_ messages from the channel where it is executed.<br/>
 **MassDel** _user_ _num_ 🡆 This will delete the last _num_ messages from the _user_ specified (as name or mention) from the channel where it is executed.
 
 ## Authorization
