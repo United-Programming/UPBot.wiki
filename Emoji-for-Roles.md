@@ -1,5 +1,8 @@
 # Emoji for Roles
-_Aliases_: **emojiforroles**, **emojiforrole**, **emojiforroles**, **emojisforroles**, **emforrole**, **emoji4roles**, **emoji4role**, **emoji4roles**, **emojis4roles**, **em4role**
+_Aliases_: **emojiforroles**, **emojiforrole**, **emojisforroles**, **emforrole**, **emoji4roles**, **emoji4role**, **emojis4roles**, **em4role**
+
+
+
 
 The bot can assign/revoke roles to the users if they add or remove an emoji to a specific message.<br/>
 **Warning** The bot can only assign roles that are below its own role priority!
