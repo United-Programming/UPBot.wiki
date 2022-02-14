@@ -13,7 +13,7 @@ Possible bot commands and configurations:
 * [Games](https://github.com/United-Programming/UPBot/wiki/Games)
 * [Refactor](https://github.com/United-Programming/UPBot/wiki/Refactor)
 * [Stats](https://github.com/United-Programming/UPBot/wiki/Stats)
-* [name](link)
+* [Tag](https://github.com/United-Programming/UPBot/wiki/Tag)
 * [name](link)
 * [name](link)
 * [name](link)
