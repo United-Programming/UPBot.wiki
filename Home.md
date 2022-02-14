@@ -7,7 +7,7 @@ The bot can run on multiple Discord server in parallel. Each configuration is do
 
 
 Possible bot commands and configurations:
-* [Ping](link)
+* [Ping](https://github.com/United-Programming/UPBot/wiki/Ping)
 * [WhoIs](link)
 * [name](link)
 * [name](link)
