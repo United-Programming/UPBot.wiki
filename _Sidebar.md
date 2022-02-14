@@ -18,6 +18,7 @@
 * [Emoji for Roles](https://github.com/United-Programming/UPBot/wiki/Emoji-for-Roles)
 ## Setup
 * [Setup TODO](link)
-* [Tracking TODO](link)
+* [Tracking](https://github.com/United-Programming/UPBot/wiki/Tracking)
+* [Admin Roles](https://github.com/United-Programming/UPBot/wiki/AdminRoles)
 * [Logs](https://github.com/United-Programming/UPBot/wiki/Logs)
 * [Version](https://github.com/United-Programming/UPBot/wiki/Version)
