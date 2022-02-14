@@ -20,5 +20,5 @@ Possible bot commands and configurations:
 * [name](link)
 * [name](link)
 * [name](link)
-* [name](link)
-* [name](link)
+* [Setup](link)
+* [Logs](https://github.com/United-Programming/UPBot/wiki/Logs)
