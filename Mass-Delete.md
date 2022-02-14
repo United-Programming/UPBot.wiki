@@ -1,5 +1,6 @@
 # MassDel
 _Aliases_: **Clear**, **Purge**
+
 **MassDel** (**_Mass Delete_**) is used to remove a significant quantity of messages with a single command.
 
 ## Parameters
