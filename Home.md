@@ -22,5 +22,5 @@ Possible bot commands and configurations:
 * [Spam Protection](https://github.com/United-Programming/UPBot/wiki/Spam-Protection) - Feature to protect from fake malicious posts (free Discord Nitro!)
 * [Emoji for Roles](https://github.com/United-Programming/UPBot/wiki/Emoji-for-Roles) - Grants roles by adding emojis to specific messages.
 * [Tracking](https://github.com/United-Programming/UPBot/wiki/Tracking) - Keep track of who join and leave the server.
-* [Setup TODO](link)
+* [Setup](https://github.com/United-Programming/UPBot/wiki/Setup) - Configure the bot to your likings.
 * [Logs](https://github.com/United-Programming/UPBot/wiki/Logs) - Have a look of what happened with the bot.
