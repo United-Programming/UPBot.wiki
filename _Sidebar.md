@@ -15,7 +15,7 @@
 ### Background features
 * [Banned Words](https://github.com/United-Programming/UPBot/wiki/Banned-Words)
 * [Spam Protection](https://github.com/United-Programming/UPBot/wiki/Spam-Protection)
-* [Emoji for Roles TODO](link)
+* [Emoji for Roles](https://github.com/United-Programming/UPBot/wiki/Emoji-for-Roles)
 ## Setup
 * [Setup TODO](link)
 * [Tracking TODO](link)
