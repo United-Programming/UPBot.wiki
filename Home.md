@@ -16,7 +16,7 @@ Possible bot commands and configurations:
 * [Tag](https://github.com/United-Programming/UPBot/wiki/Tag)
 * [Timezone](https://github.com/United-Programming/UPBot/wiki/Timezone)
 * [UnityDocs](https://github.com/United-Programming/UPBot/wiki/UnityDocs)
-* [Version TODO](link)
+* [Version](https://github.com/United-Programming/UPBot/wiki/Version)
 * [Tracking TODO](link)
 * [Ranks TODO](link)
 * [Banned Words TODO](link)
