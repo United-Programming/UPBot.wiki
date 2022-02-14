@@ -7,16 +7,16 @@ The bot can run on multiple Discord server in parallel. Each configuration is do
 
 
 Possible bot commands and configurations:
-* [Ping](https://github.com/United-Programming/UPBot/wiki/Ping)
-* [WhoIs](https://github.com/United-Programming/UPBot/wiki/WhoIs)
-* [MassDel](https://github.com/United-Programming/UPBot/wiki/Mass-Delete)
-* [Games](https://github.com/United-Programming/UPBot/wiki/Games)
-* [Refactor](https://github.com/United-Programming/UPBot/wiki/Refactor)
-* [Stats](https://github.com/United-Programming/UPBot/wiki/Stats)
-* [Tag](https://github.com/United-Programming/UPBot/wiki/Tag)
-* [Timezone](https://github.com/United-Programming/UPBot/wiki/Timezone)
-* [UnityDocs](https://github.com/United-Programming/UPBot/wiki/UnityDocs)
-* [Version](https://github.com/United-Programming/UPBot/wiki/Version)
+* [Ping](https://github.com/United-Programming/UPBot/wiki/Ping) - Check if the bot is alive.
+* [WhoIs](https://github.com/United-Programming/UPBot/wiki/WhoIs) - Check who an user is.
+* [MassDel](https://github.com/United-Programming/UPBot/wiki/Mass-Delete) - Delete a big amount of messages.
+* [Games](https://github.com/United-Programming/UPBot/wiki/Games) - Simple games that can be played.
+* [Refactor](https://github.com/United-Programming/UPBot/wiki/Refactor) - Cleanup code and reformat it to make it more readable.
+* [Stats](https://github.com/United-Programming/UPBot/wiki/Stats) - Show some stats about the Discord guild.
+* [Tag](https://github.com/United-Programming/UPBot/wiki/Tag) - Register and quickly show some contents defined by tags.
+* [Timezone](https://github.com/United-Programming/UPBot/wiki/Timezone) - Show the time zones of the users.
+* [UnityDocs](https://github.com/United-Programming/UPBot/wiki/UnityDocs) - Search Unity docs for scripts.
+* [Version](https://github.com/United-Programming/UPBot/wiki/Version) - Display the version of the bot.
 * [Tracking TODO](link)
 * [Ranks TODO](link)
 * [Banned Words TODO](link)
