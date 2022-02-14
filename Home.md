@@ -1,1 +1,24 @@
-Welcome to the UPBot wiki!
+Welcome to the **UPBot** wiki!
+
+The wiki describes how to use and how to expand the bot.
+The bot can run on multiple Discord server in parallel. Each configuration is done per-guild.
+
+**_TODO_** _add link to add the bot to a guild directly from the server_
+
+
+Possible bot commands and configurations:
+* [Ping](link)
+* [WhoIs](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
+* [name](link)
