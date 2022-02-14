@@ -17,7 +17,7 @@
 * [Spam Protection](https://github.com/United-Programming/UPBot/wiki/Spam-Protection)
 * [Emoji for Roles](https://github.com/United-Programming/UPBot/wiki/Emoji-for-Roles)
 ## Setup
-* [Setup TODO](link)
+* [Setup](https://github.com/United-Programming/UPBot/wiki/Setup)
 * [Tracking](https://github.com/United-Programming/UPBot/wiki/Tracking)
 * [Admin Roles](https://github.com/United-Programming/UPBot/wiki/AdminRoles)
 * [Logs](https://github.com/United-Programming/UPBot/wiki/Logs)
