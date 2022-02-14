@@ -12,7 +12,7 @@ Possible bot commands and configurations:
 * [MassDel](https://github.com/United-Programming/UPBot/wiki/Mass-Delete)
 * [Games](https://github.com/United-Programming/UPBot/wiki/Games)
 * [Refactor](https://github.com/United-Programming/UPBot/wiki/Refactor)
-* [name](link)
+* [Stats](https://github.com/United-Programming/UPBot/wiki/Stats)
 * [name](link)
 * [name](link)
 * [name](link)
