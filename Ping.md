@@ -10,4 +10,4 @@ It will just answer with a short message (that will vary from time to time.)
 **Ping** is enable by default to every one in the Discord guild.
 The authorization is pre-defined like this to allow testing the bot joining a server.
 
-Ping can be disabled or authorized to everybody or just [admins](link to admins roles TODO).
+Ping can be disabled or authorized to everybody or just [admins](https://github.com/United-Programming/UPBot/wiki/AdminRoles).
