@@ -9,7 +9,7 @@ The bot can run on multiple Discord server in parallel. Each configuration is do
 Possible bot commands and configurations:
 * [Ping](https://github.com/United-Programming/UPBot/wiki/Ping)
 * [WhoIs](https://github.com/United-Programming/UPBot/wiki/WhoIs)
-* [name](link)
+* [MassDel](https://github.com/United-Programming/UPBot/wiki/Mass-Delete)
 * [name](link)
 * [name](link)
 * [name](link)
