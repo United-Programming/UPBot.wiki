@@ -14,7 +14,7 @@ Possible bot commands and configurations:
 * [Refactor](https://github.com/United-Programming/UPBot/wiki/Refactor)
 * [Stats](https://github.com/United-Programming/UPBot/wiki/Stats)
 * [Tag](https://github.com/United-Programming/UPBot/wiki/Tag)
-* [name](link)
+* [Timezone](https://github.com/United-Programming/UPBot/wiki/Timezone)
 * [name](link)
 * [name](link)
 * [name](link)
