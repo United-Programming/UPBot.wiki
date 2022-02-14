@@ -18,7 +18,7 @@ Possible bot commands and configurations:
 * [UnityDocs](https://github.com/United-Programming/UPBot/wiki/UnityDocs) - Search Unity docs for scripts.
 * [Version](https://github.com/United-Programming/UPBot/wiki/Version) - Display the version of the bot.
 * [Ranks](https://github.com/United-Programming/UPBot/wiki/Ranking) - Keeps track of some experience and contribution to the server in 4 different ways.
-* [Banned Words TODO](link)
+* [Banned Words](https://github.com/United-Programming/UPBot/wiki/Banned-Words) - Remove posts containing specific words.
 * [Spam Protection](https://github.com/United-Programming/UPBot/wiki/Spam-Protection) - Feature to protect from fake malicious posts (free Discord Nitro!)
 * [Emoji for Roles TODO](link)
 * [Tracking TODO](link)
