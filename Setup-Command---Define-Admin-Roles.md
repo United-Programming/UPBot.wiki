@@ -2,7 +2,7 @@
 `setup` `adminroles` `remove`<br/>
 `setup` `adminroles` `list`<br/>
 `setup` `adminroles` _role1_ _role2_ ...<br/>
-`admins`  is a valid alternate name<br/>
+`admins`  is a valid alternate name for this command.<br/>
 
 # Result
 The command `remove` will remove **ALL** admin roles that were specified.<br/>
