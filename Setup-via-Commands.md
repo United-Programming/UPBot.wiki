@@ -11,7 +11,7 @@ Possible configuration commands:
 * `Setup` [WhoIs](https://github.com/United-Programming/UPBot/wiki/Setup-Command---WhoIs)
 * `Setup` [MassDel](https://github.com/United-Programming/UPBot/wiki/Setup-Command---MassDel)
 * `Setup` [Games](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Games)
-* `Setup` [name](link)
+* `Setup` [Refactor](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Refactor)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
