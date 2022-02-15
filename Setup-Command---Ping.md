@@ -1,5 +1,5 @@
 # Format
-`setup` `ping`_mode_
+`setup` `ping` _mode_
 
 # Result
 This command enable/disable the **Ping** command.<br/>
