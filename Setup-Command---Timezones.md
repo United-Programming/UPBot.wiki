@@ -1,5 +1,5 @@
 # Format
-`setup` `timezones` `set` _mode_
+`setup` `timezones` `set` _mode_<br/>
 `setup` `timezones` `get` _mode_
 
 # Result
