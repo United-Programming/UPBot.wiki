@@ -13,7 +13,7 @@ Possible configuration commands:
 * `Setup` [Games](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Games)
 * `Setup` [Refactor](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Refactor)
 * `Setup` [UnityDocs](https://github.com/United-Programming/UPBot/wiki/Setup-Command---UnityDocs)
-* `Setup` [name](link)
+* `Setup` [Timezones](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Timezones)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
