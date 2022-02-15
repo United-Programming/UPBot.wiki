@@ -1,7 +1,8 @@
 Welcome to the **UPBot** wiki!
 
 The wiki describes how to use and how to expand the bot.
-The bot can run on multiple Discord server in parallel. Each configuration is done per-guild.
+The bot can run on multiple Discord server in parallel. Each configuration is done per-guild.<br/>
+This bot does not work in Direct Messages and cannot be configured or used in a Direct Message.
 
 **_TODO_** _add link to add the bot to a guild directly from the server_
 
