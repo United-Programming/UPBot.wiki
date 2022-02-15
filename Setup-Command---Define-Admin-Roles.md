@@ -1,14 +1,12 @@
 # Format
-`setup` `trackingchannel` _channel_<br/>
-`setup` `trackingchannel` _channel_ `j` `l` `r`<br/>
-`setup` `trackingchannel` `j` `l` `r`<br/>
-`setup` `trackingchannel` _remove_
+`setup` `adminroles` `remove`<br/>
+`setup` `adminroles` `list`<br/>
+`setup` `adminroles` _role1_ _role2_ ...<br/>
+`admins`  is a valid alternate name<br/>
 
 # Result
-The command `remove` will simply remove any tracking channel. Disabling the feature.<br/>
-Passing a channel (mentioned or just by name) will set the specified channel as tracking channel.
+The command `remove` will remove **ALL** admin roles that were specified.<br/>
+The command `list` will show all the roles that are defined as admins for the bot.
 
-The option `j`, `l`, and `r` are used to specify what to track in the channel:
-* `j` is to track users that will join (each new user is listed)
-* `l` is to track users that left (each user that was there for more than a minute and lest will be listed)
-* `r` is to track when users will get new roles
+You can add the roles one by one or all together, you can use the mention symbol (`@`) or just type the name to find them.<br/>
+The roles specified will be added to the list. If you need to remove some, you have to remove all of them and the re-add the ones you want.
