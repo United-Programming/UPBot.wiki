@@ -14,7 +14,7 @@ Possible configuration commands:
 * `Setup` [UnityDocs](https://github.com/United-Programming/UPBot/wiki/Setup-Command---UnityDocs)
 * `Setup` [Timezones](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Timezones)
 * `Setup` [TrackingChannel](https://github.com/United-Programming/UPBot/wiki/Setup-Command---TrackingChannel)
-* `Setup` [name](link)
+* `Setup` [AdminRoles](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Define-Admin-Roles)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
