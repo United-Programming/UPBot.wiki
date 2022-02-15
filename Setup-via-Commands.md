@@ -16,7 +16,7 @@ Possible configuration commands:
 * `Setup` [TrackingChannel](https://github.com/United-Programming/UPBot/wiki/Setup-Command---TrackingChannel)
 * `Setup` [AdminRoles](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Define-Admin-Roles)
 * `Setup` [SpamProtection](https://github.com/United-Programming/UPBot/wiki/Setup-Command---SpamProtection)
-* `Setup` [name](link)
+* `Setup` [Stats](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Stats)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
