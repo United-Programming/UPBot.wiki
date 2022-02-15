@@ -12,7 +12,7 @@ Possible configuration commands:
 * `Setup` [MassDel](https://github.com/United-Programming/UPBot/wiki/Setup-Command---MassDel)
 * `Setup` [Games](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Games)
 * `Setup` [Refactor](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Refactor)
-* `Setup` [name](link)
+* `Setup` [UnityDocs](https://github.com/United-Programming/UPBot/wiki/Setup-Command---UnityDocs)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
