@@ -8,9 +8,9 @@
 
 # Result
 Use `enable` and `disable` to enable/disable the feature.<br/>
-`clear` will remove all the words inside the list.<br.>
+`clear` will remove all the words inside the list.<br/>
 `list` will show the list of all banned words.
 
-`add` will add the word specified in the command to the list of words that cannot be used on the Discord Guild.<br.>
-`remove` will remove the word specified in the command from the list of words that cannot be used on the Discord Guild.<br.>
+`add` will add the word specified in the command to the list of words that cannot be used on the Discord Guild.<br/>
+`remove` will remove the word specified in the command from the list of words that cannot be used on the Discord Guild.<br/>
 The words are not case sensitive and cannot contain spaces. Minimum size for a word is 4 letters.
