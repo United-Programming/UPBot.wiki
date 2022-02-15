@@ -1,5 +1,5 @@
 # Format
-'setup' 'list'
+`setup` `list`
 
 # Result
 This command will just show a short version of the full configuration of the bot for this Discord Guild.
