@@ -18,7 +18,7 @@ Possible configuration commands:
 * `Setup` [SpamProtection](https://github.com/United-Programming/UPBot/wiki/Setup-Command---SpamProtection)
 * `Setup` [Stats](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Stats)
 * `Setup` [BannedWords](https://github.com/United-Programming/UPBot/wiki/Setup-Command---BannedWords)
-* `Setup` [name](link)
+* `Setup` [Scores](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Scores) (same as **Ranks**)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
