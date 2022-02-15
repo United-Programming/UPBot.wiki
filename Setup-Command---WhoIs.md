@@ -1,5 +1,5 @@
 # Format
-`setup` `whois`_mode_
+`setup` `whois` _mode_
 
 # Result
 This command enable/disable the **WhoIs** command.<br/>
