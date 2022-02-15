@@ -13,7 +13,7 @@ Possible configuration commands:
 * `Setup` [Refactor](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Refactor)
 * `Setup` [UnityDocs](https://github.com/United-Programming/UPBot/wiki/Setup-Command---UnityDocs)
 * `Setup` [Timezones](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Timezones)
-* `Setup` [name](link)
+* `Setup` [TrackingChannel](https://github.com/United-Programming/UPBot/wiki/Setup-Command---TrackingChannel)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
