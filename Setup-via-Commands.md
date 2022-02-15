@@ -17,7 +17,7 @@ Possible configuration commands:
 * `Setup` [AdminRoles](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Define-Admin-Roles)
 * `Setup` [SpamProtection](https://github.com/United-Programming/UPBot/wiki/Setup-Command---SpamProtection)
 * `Setup` [Stats](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Stats)
-* `Setup` [name](link)
+* `Setup` [BannedWords](https://github.com/United-Programming/UPBot/wiki/Setup-Command---BannedWords)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
