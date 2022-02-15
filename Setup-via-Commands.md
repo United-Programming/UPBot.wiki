@@ -15,7 +15,7 @@ Possible configuration commands:
 * `Setup` [Timezones](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Timezones)
 * `Setup` [TrackingChannel](https://github.com/United-Programming/UPBot/wiki/Setup-Command---TrackingChannel)
 * `Setup` [AdminRoles](https://github.com/United-Programming/UPBot/wiki/Setup-Command---Define-Admin-Roles)
-* `Setup` [name](link)
+* `Setup` [SpamProtection](https://github.com/United-Programming/UPBot/wiki/Setup-Command---SpamProtection)
 * `Setup` [name](link)
 * `Setup` [name](link)
 * `Setup` [name](link)
